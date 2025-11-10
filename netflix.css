@@ -1,0 +1,372 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    scroll-behavior: smooth;
+}
+* a{
+    color: white;
+    text-decoration: none;
+}
+body{
+    background-color: black;
+}
+
+.maincontainer{
+   /* border: 2px solid red;*/
+   /* padding: 0rem 2rem;*/
+    
+}
+
+.backgroungcontainer{
+    background: url(images/banner.jpg);
+    filter: blur(16px);
+    height: 100vh;
+    position: relative;
+     
+}
+.pinkoverly{
+    background-color: rgba(121, 56, 67, 0.382);
+    height: 100%;
+    width: 100%;
+}
+.contentcontainer{
+    position: absolute;
+    top: 0;
+    background-color: rgba(0, 0, 0, .5);
+    padding: 0rem 2rem;
+
+}
+
+nav{
+    /*border: 2px solid green;*/
+    height: 20vh;
+    position: fixed;
+    z-index: 10000;
+}
+.uppernavbar{
+    /*border: 2px solid blue;*/
+    display: flex;
+    height: 50%;
+}
+
+.uppernavbarleft{
+    /*border: 2px solid #f642f3;*/
+    width: 50%;
+    
+}
+
+.netfilxlogo{
+    width: 29%;
+}
+.uppernavbarright{
+    /* border: 2px solid red;*/
+    width: 50%; 
+
+}
+.navbarbutton{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    /* border: 2px solid green;*/
+    height: 100%; 
+
+    
+}
+.languagebutton{
+    display: flex;
+    padding: .4rem .8rem;
+    border-radius: 50px;
+    background: transparent;
+    border: 1px solid white ;
+    outline: none;
+    color: white;
+    font-size: 1rem;
+
+}
+.signinbutton{
+    background-color: #fff;
+    padding: .4rem .8rem;
+    border-radius: 50px;
+    border: 1px solid white ;
+    outline: none;
+    border: none;
+    margin-left: 10px;
+    font-size: 1rem;
+   
+}
+.languagebutton p{
+    margin-left: 5px;
+    
+
+}
+
+.lowernavbar{
+    /*border: 2px solid red;*/
+    height: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.menulist{
+    /*border: 2px solid rgb(72, 255, 72);*/
+    width: 40%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 50px;
+    background: rgba(0, 0, 0, .7);
+    box-shadow: 2px 3px  14px rgba (0, 0, 0, .5); 
+    backdrop-filter: blur(7px);
+    height: 7vh;
+}
+.menulist li{
+    /*border: 2px solid red;*/
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+}
+.sectioncontainer{
+    margin-top: 20vh;
+    
+}
+
+.banner{
+   /*border: 2px solid red; */
+   height: 90vh;
+   background-image: url(images/banner.jpg);
+   background-size: 100% 100%;
+   border-radius: 20px;
+   position: relative;
+
+   
+}
+.overlay{
+    height: 100% ;
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,.3), rgba(0,0,0,.7),black);
+    border-radius: 20px;
+}
+.bannercontainer{
+    /*border: 2px solid red;*/
+    position: absolute;
+    height: 80%;
+    width: 100%;
+    bottom: 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.bannercontainer h2{
+    font-size: 4rem;
+    /*border: 2px solid green;*/
+    width: 50%;
+    text-align: center;
+
+}
+.bannercontainer h4{
+    font-size: 1.5rem;
+    margin: 20px;
+}
+.bannercontainer p{
+    font-size: 1rem;
+    margin: 20px;
+}
+.inputcontainer{
+    /*.backgroungcontainer: 2px solid green;*/
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+.emailinputbox{
+    padding: 1rem 2rem;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.3);
+    width: 60%;
+    color: white;
+    font-size: 1rem;
+
+}
+.emailinputbox::placeholder{
+    color: white;
+    
+
+}
+.getstartedbutton{
+    width: 30%;
+    background-color: red;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+
+.movies,
+.plan,
+.reason,
+.faq,
+.started{
+    /*border: 2px solid red;*/
+    color: white;
+    
+}
+.movies h2,
+.plan h2,
+.reason h2,
+.faq h2{
+    /*border: 2px solid red;*/
+    margin-left: 5rem;
+    font-size: 2.5rem;
+}
+.moviecontainer,
+.plancontainer,
+.reasoncontainer,
+.faqcontainer{
+    /*border: 2px solid rgb(25, 255, 25);*/
+    height: 100%;
+    width: 90%;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 2rem auto;
+}
+.moviecard{
+    width: 12%;
+    /*border: 2px solid yellow;*/
+    height: 38vh;
+    border-radius: 20px;
+    position: relative;
+}
+.movienumbercontainer{
+    position: absolute;
+    left: -20px;
+}
+.movienumbercontainer span{
+    color: rgba(0, 0, 0, 0.8);
+    -webkit-text-stroke: 0.125rem rgb(255, 255, 255);
+    text-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.5);
+    font-size: 4rem;
+}
+.movieimagecontainer{
+    width: 100%;
+    height: 100%;
+}
+.movieimagecontainer img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+
+}
+.plancard, .reasoncard{
+    /*border: 2px solid rgb(121, 255, 121);*/
+    height: 40vh;
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    border-radius: 20px ;
+    border: 2px solid rgba(255, 255, 255, 0.372) ;
+   
+}
+.plancard1{
+    background: linear-gradient(149deg, #1C4072 6.96%, #172B47 40.17%, #120c1f 73.39%);
+}
+.plancard2{
+    background: linear-gradient(149deg, #1D529D 6.96%, #233371 40.17%, #120c1f 73.39%);
+
+}
+.plancard3{
+    background: linear-gradient(149deg, #792A95 6.96%, #38216C 40.17%, #120c1f 73.39%);
+    
+}
+.plancard4{
+    background: linear-gradient(149deg, #922556 6.96%, #391945 40.17%, #120C1f 73.39%);
+    
+}
+
+.plancard h2{
+    margin-left: 0;
+
+}
+.plancard P{
+    font-size: 1rem;
+
+}
+.reasoncard{
+    background: rgb(47, 47, 47);
+    border: none;
+    height: 33vh;
+
+    
+}
+.reasoncard h2{
+    font-size: 1.5rem;
+    margin-left: 0;
+    margin-bottom: 10px;
+}
+.reasoncard p{
+    font-size: 0.9rem;
+}
+.reasoncardlowercontent{
+    display: flex;
+    justify-content: end;
+}
+.reasoncardlowercontent svg{
+    height: 50px;
+    width: 50px;
+
+
+}
+.faqcard{
+    /*border: 2px solid red;*/
+    width: 100%;
+}
+
+.faqquestion,
+.faqanswer{
+    padding: 2rem;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    background-color:rgb(47, 47, 47); ;
+}
+.faqquestion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.faqquestion span{
+    font-size: 2rem;
+    font-weight: 900;
+}
+.faqanswer{
+    display: none;
+}
+.faqcard:hover{
+    cursor: pointer;
+}
+.faqcard:hover .faqanswer{
+    display: block;
+    cursor: pointer;
+
+}
+.faqcontainer{
+    flex-direction: column;
+}
+.started{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.started p{
+    margin-bottom: 1rem;
+}
